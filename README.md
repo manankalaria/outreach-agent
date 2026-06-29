@@ -1,5 +1,10 @@
 # Outreach Agent
 
+## Screenshots
+<img width="1052" height="647" alt="SS 2" src="https://github.com/user-attachments/assets/61966c1f-de06-43f0-bfcb-87d6c49ea390" />
+<img width="576" height="100" alt="SS 1" src="https://github.com/user-attachments/assets/7ba3de08-2700-41e1-82d5-9fe46ac1ef58" />
+
+
 **An autonomous lead-research and outreach agent. Give it target criteria or a list of companies; it researches each one on the web, drafts outreach grounded in what it actually found, and — once you approve — sends on a safe, throttled schedule.** It refuses to invent details about a company it can't find, which is what makes it safe to point at a real list.
 
 This is the core of a full outbound pipeline, built so the two ends — lead sourcing and sending — plug in as modules.
